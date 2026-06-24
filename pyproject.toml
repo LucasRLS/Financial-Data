@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "financial-data"
+version = "1.0.0"
+description = "Sistema para análise de investimentos com extração de dados de notas da Nu Investimentos"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "All rights reserved"}
+authors = [
+    {name = "Lucas Rafael Leandro Silva", email = "lucas.rafael@example.com"}
+]
+keywords = [
+    "investimentos",
+    "análise",
+    "extração-dados",
+    "nubank",
+    "bolsa-valores"
+]
+
+dependencies = [
+    "pdfplumber>=0.10.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "flake8>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/[usuario]/Financial-Data"
+Documentation = "https://github.com/[usuario]/Financial-Data/wiki"
+Repository = "https://github.com/[usuario]/Financial-Data.git"
+"Bug Tracker" = "https://github.com/[usuario]/Financial-Data/issues"
+
+[tool.setuptools]
+packages = ["ferramentas"]
+
+[tool.black]
+line-length = 100
+target-version = ["py38"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=ferramentas --cov-report=html"

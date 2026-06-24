@@ -1,0 +1,15 @@
+# Dependências do projeto Financial Data - Ferramentas de Extração
+# Python 3.8+
+
+# Extração de dados de PDFs
+pdfplumber==0.10.3
+
+# Processamento de dados (opcional, para funcionalidades futuras)
+pandas==2.2.0
+openpyxl==3.11.0
+
+# Validação de dados (opcional)
+jsonschema==4.21.1
+
+# Logging e monitoramento (opcional)
+python-dotenv==1.0.0
